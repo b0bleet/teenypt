@@ -1,0 +1,72 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+*.manifest
+*.spec
+.eggs/
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints
+# Exclude automatically generated notebook checkpoints
+**/.ipynb_checkpoints/*
+
+# --- Logs & Debug ---
+*.log
+*.out
+*.err
+logs/
+debug.log
+
+# --- Data & Models ---
+models/
+data/
+datasets/
+*.csv
+*.tsv
+*.jsonl
+*.json
+*.parquet
+*.pkl
+*.h5
+*.pt
+*.bin
+*.ckpt
+*.onnx
+*.tflite
+*.npz
+*.npy
+*.model
+*.weights
+*.safetensors
+output/
+outputs/
+checkpoints/
+runs/
+results/
+wandb/
+mlruns/
+
+# --- Cache & Temporary ---
+.cache/
+.pytest_cache/
+__pypackages__/
+pip-wheel-metadata/
+*.tmp
+*.temp
+tmp/
+temp/
+.mypy_cache/
+.pyre/
+.pytype/
+.dmypy.json
